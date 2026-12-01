@@ -1,11 +1,5 @@
 # Changelog
 
-## [1.3.7](https://github.com/archoleat/semantic-release-define-config/compare/v1.3.6...v1.3.7) (2026-12-01)
-
-### Documentation
-
-* explain Node regression test entry points ([08dd721](https://github.com/archoleat/semantic-release-define-config/commit/08dd721aa91c84f02be9c28fea42f210f6b56bfa))
-
 ## [1.3.6](https://github.com/archoleat/semantic-release-define-config/compare/v1.3.5...v1.3.6) (2026-11-09)
 
 ### Bug Fixes
