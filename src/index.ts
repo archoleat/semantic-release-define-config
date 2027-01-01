@@ -1,4 +1,4 @@
-import type { UserConfig } from '#types/user-config.js';
+import type { UserConfig } from '#types/user-config.ts';
 
 /**
  * Define an Semantic Release config.
